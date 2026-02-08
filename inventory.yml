@@ -1,0 +1,13 @@
+# Add your hosts here. Groups are populated dynamically via state file.
+# Example:
+#
+# webservers:
+#   hosts:
+#     web01:
+#       ansible_host: 192.168.1.10
+#       ansible_user: root
+#
+# For dynamic provisioning, leave groups empty and use ftl.add_host():
+#
+# servers:
+#   hosts: {}

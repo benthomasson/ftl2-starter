@@ -1,0 +1,7 @@
+.ftl2-state.json
+.ftl2-deps.txt
+.ftl2-modules.txt
+*.pyz
+audit.json
+__pycache__/
+.venv*/
